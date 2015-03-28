@@ -2,4 +2,8 @@
 * `git checkout -b $FEATURE dev`
 * `touch test_file; git add test_file; git commit -m "Dumb testfile";`
 * `git push origin HEAD:refs/for/$FEATURE`
-* Now enjoy dealing with Gerrit's UI
+* Deal with Gerrit's UI
+* ???
+* Profit.
+
+Try not to kill any kittens while you "enjoy" the process.
