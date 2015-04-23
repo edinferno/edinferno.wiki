@@ -26,7 +26,7 @@
 
  * [NAOqi](http://doc.aldebaran.com/1-14/naoqi/motion/control-stiffness-api.html#ALMotionProxy::rest)
 
- * **Desc:** Awakes the robot (Full stiffness, all joints, initial position).
+ * **Desc:** Sends the robot to the rest position and switches off stiffness for all joints.
 
  * **Req:** std_srvs::Empty
 
