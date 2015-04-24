@@ -12,7 +12,7 @@
 ***
 ## ROS Services:
 
-### motion/awake
+### motion/wakeUp
 
  * [NAOqi](http://doc.aldebaran.com/1-14/naoqi/motion/control-stiffness-api.html#ALMotionProxy::wakeUp)
 
