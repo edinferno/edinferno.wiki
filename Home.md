@@ -4,5 +4,5 @@ We are the team of the University of Edinburgh competing in the Standard Platfor
 
 This contains technical documentation about the project.
 
-### [Motion](https://github.com/edinferno/edinferno/wiki/Motion)
+### [[Motion|Motion]]
 ### [[Motion Planning|MotionPlanning]]
