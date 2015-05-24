@@ -1,5 +1,5 @@
 # Capturing images with OpenCV on the NAO
-You should replace `/usr/lib/libopencv_highgui.so.2.3.1` on the robot with [this one](https://drive.google.com/file/d/0B8FD-SqruoMxVW94a3ZZa2VlYlE/view?usp=sharing).
+You should replace `/usr/lib/libopencv_highgui.so.2.3.1` on the robot with [this one](https://drive.google.com/file/d/0B8FD-SqruoMxVW94a3ZZa2VlYlE/view?usp=sharing). If you are interested why keep reading.
 
 ### Recompiling OpenCV
 The Linux Gentoo driver, which is running on the V4 head, has limited capabilities and using the VideoCapture class of OpenCV to capture images leads to crashes. In order to fix that a slight change of the OpenCV highgui module is required. 
