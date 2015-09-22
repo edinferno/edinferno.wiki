@@ -1,8 +1,8 @@
 First, install VirtualBox on your machine:
 https://help.ubuntu.com/community/VirtualBox/Installation
 
-Then, download the ROS opennaoVM from here:
-https://drive.google.com/open?id=0B8FD-SqruoMxX3lwc1Q2WFRPNFE
+Then, download the Edante ROS opennaoVM from here:
+https://drive.google.com/open?id=0BxTFgWUpmKboaTVmXzhmbmRtUjQ
 
 In VirtualBox, "Import Virtual Appliance" and point it to your .ova file. Select the checkbox regarding resetting your MAC Address (So IPs may differ between PCs using the same VM).
 You can then edit its settings to enable connectivity in "Network" selecting "Bridged Adapter".
