@@ -35,7 +35,7 @@ If the script fails, complaining that it cannot find a msg/.h file, try making t
 
 `./catkin_make_edante.sh msgs`
 
-
+And you should then have your code compiled and ready to be deployed on the Nao!
 
 
 
