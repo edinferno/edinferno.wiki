@@ -27,7 +27,13 @@ git clone https://github.com/edinferno/edinferno.git`
 
 If it was cloned successfully, you can inspect the code in `~/ros/src/Edinferno/edante/`.
 
-To compile, use the scripts in the `edante` folder. 
+To compile the code, run the script in the `edante` folder:
+
+`./catkin_make_edante.sh`
+
+If the script fails, complaining that it cannot find a msg/.h file, try making the msgs first
+
+`./catkin_make_edante.sh msgs`
 
 
 
